@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2024-11-05 21:04:14.142753
+                        Generated: 2026-11-30 11:19:07.622767
 */
 
 /** Namespace for all functionality of the VSCP provided libraries.
@@ -154,6 +154,7 @@ vscp.constants.classes = {
     VSCP_CLASS2_SECURITY: 1034,
     VSCP_CLASS2_MEASUREMENT_STR: 1040,
     VSCP_CLASS2_MEASUREMENT_FLOAT: 1060,
+    VSCP_CLASS2_TIMED_WEATHER_FORECAST: 1080,
     VSCP_CLASS2_VSCPD: 65535
 
 };
