@@ -308,3 +308,10 @@ vscpClient.readEvent({
 <hr>
 Copyright &copy; 2015-2021 Andreas Merkle <vscp@blue-andi.de><br />
 Copyright &copy; 2012-2021 <a href="http://www.vscp.org">The VSCP Project</a>
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscp-js.pdf](https://github.com/grodansparadis/vscp-js/releases/download/docs-latest/vscp-js.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).

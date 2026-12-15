@@ -12,3 +12,5 @@
  * [VSCP documentation portal](https://docs.vscp.org)
 
  
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscp-js/releases/download/docs-latest/vscp-js.pdf)

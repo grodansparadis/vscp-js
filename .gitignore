@@ -2,3 +2,6 @@ node_modules/
 
 # Codacy tooling
 .codacy/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscp-js.pdf
