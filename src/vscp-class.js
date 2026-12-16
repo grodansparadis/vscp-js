@@ -1,8 +1,8 @@
 // VSCP class definition file
 //
-// Copyright © 2012-2021 Ake Hedman, The VSCP Project
+// Copyright © 2012-2026 Ake Hedman, The VSCP Project
 // <info@vscp.org>
-// Copyright © 2015-2021 Andreas Merkle
+// Copyright © 2015-2026 Andreas Merkle
 // <vscp@blue-andi.de>
 //
 // Licence:
@@ -11,7 +11,7 @@
 //
 // The MIT License (MIT)
 //
-// Copyright © 2012-2021 The VSCP Project
+// Copyright © 2012-2026 The VSCP Project
 //
 // Permission is hereby granted, free of charge, to any person obtaining a copy
 // of this software and associated documentation files (the "Software"), to deal
@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2026-11-30 11:19:07.622767
+                        Generated: 2026-12-16 14:25:01.255479
 */
 
 /** Namespace for all functionality of the VSCP provided libraries.

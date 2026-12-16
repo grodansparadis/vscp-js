@@ -1,8 +1,8 @@
 // VSCP type definition file
 //
-// Copyright © 2012-2021 Ake Hedman, The VSCP Project
+// Copyright © 2012-2026 Ake Hedman, The VSCP Project
 // <info@vscp.org>
-// Copyright © 2015-2021 Andreas Merkle
+// Copyright © 2015-2026 Andreas Merkle
 // <vscp@blue-andi.de>
 //
 // Licence:
@@ -11,7 +11,7 @@
 //
 // The MIT License (MIT)
 //
-// Copyright © 2012-2021 The VSCP Project
+// Copyright © 2012-2026 The VSCP Project
 //
 // Permission is hereby granted, free of charge, to any person obtaining a copy
 // of this software and associated documentation files (the "Software"), to deal
@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2026-11-30 11:19:07.809342
+                        Generated: 2026-12-16 14:25:02.129811
 */
 
 /** Namespace for all functionality of the VSCP provided libraries.
@@ -359,6 +359,12 @@ vscp.constants.types = {
     VSCP_TYPE_INFORMATION_INCREMENTED: 86,
     VSCP_TYPE_INFORMATION_DECREMENTED: 87,
     VSCP_TYPE_INFORMATION_PROXIMITY_DETECTED: 88,
+    VSCP_TYPE_INFORMATION_MOONRISE: 89,
+    VSCP_TYPE_INFORMATION_MOONSET: 90,
+    VSCP_TYPE_INFORMATION_NEW_MOON: 91,
+    VSCP_TYPE_INFORMATION_FIRST_QUARTER_MOON: 92,
+    VSCP_TYPE_INFORMATION_FULL_MOON: 93,
+    VSCP_TYPE_INFORMATION_LAST_QUARTER_MOON: 94,
  
 //  CLASS1.CONTROL = 30  -  Control
     VSCP_TYPE_CONTROL_GENERAL: 0,
