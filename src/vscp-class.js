@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2026-12-16 14:25:01.255479
+                        Generated: 2026-12-18 16:59:14.049623
 */
 
 /** Namespace for all functionality of the VSCP provided libraries.
@@ -90,6 +90,7 @@ vscp.constants.classes = {
     VSCP_CLASS1_WEATHER_FORECAST: 95,
     VSCP_CLASS1_PHONE: 100,
     VSCP_CLASS1_DISPLAY: 102,
+    VSCP_CLASS1_ENERGY_STATUS: 108,
     VSCP_CLASS1_IR: 110,
     VSCP_CLASS1_CONFIGURATION: 120,
     VSCP_CLASS1_GNSS: 206,
@@ -136,6 +137,7 @@ vscp.constants.classes = {
     VSCP_CLASS2_LEVEL1_WEATHERFORECAST: 607,
     VSCP_CLASS2_LEVEL1_PHONE: 612,
     VSCP_CLASS2_LEVEL1_DISPLAY: 614,
+    VSCP_CLASS2_LEVEL1_ENERGY_STATUS: 620,
     VSCP_CLASS2_LEVEL1_IR: 622,
     VSCP_CLASS2_LEVEL1_GNSS: 718,
     VSCP_CLASS2_LEVEL1_WIRELESS: 724,
